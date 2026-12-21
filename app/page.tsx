@@ -3,6 +3,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { Volante } from "@/components/volante";
 import { SumHistogram, FrequencyChart } from "@/components/charts";
+import { NumberGenerator } from "@/components/number-generator";
 import { getDraws, getMeta, getPrize, fmtDate, fmtNum, fmtBrl, fmtP } from "@/lib/data";
 import { drawStats, chiSquareUniform, frequencies } from "@/lib/stats";
 import { sumDistribution, expectedHVL } from "@/lib/probability";
@@ -71,6 +72,11 @@ export default function HomePage() {
           este app faz: mostra o que já aconteceu, mede desvios do esperado e educa sobre
           probabilidade.
         </p>
+      </section>
+
+      {/* gerador de jogos */}
+      <section>
+        <NumberGenerator previous={last.numbers} />
       </section>
 
       {/* cards principais */}

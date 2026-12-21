@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { getDraws } from "@/lib/data";
 import { calibrate } from "@/lib/patterns";
 import { PatternScorer } from "@/components/pattern-scorer";
+import { NumberGenerator } from "@/components/number-generator";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 
@@ -21,7 +22,9 @@ const AXES = [
 ];
 
 export default function PadroesPage() {
-  const cal = calibrate(getDraws());
+  const draws = getDraws();
+  const cal = calibrate(draws);
+  const previous = draws[draws.length - 1].numbers;
 
   return (
     <div className="space-y-6">
@@ -35,9 +38,12 @@ export default function PadroesPage() {
           <span className="font-medium text-foreground">3.099 sorteios reais</span>. O score não
           aumenta sua chance de acertar — ela é sempre 1/50.063.860 — mas favorece jogos
           “equilibrados” (o tipo que historicamente saiu) e menos jogados (maior fatia de
-          prêmio se houver acertamento).
+          prêmio se houver acertamento). Quer um jogo pronto para levar à lotérica? Gere com o
+          gerador abaixo.
         </p>
       </div>
+
+      <NumberGenerator previous={previous} />
 
       <PatternScorer />
 
