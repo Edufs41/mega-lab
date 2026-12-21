@@ -1,0 +1,76 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # Ter/Qui/Sáb 21:30 BRT (00:30 UTC de Qua/Sex/Dom) — após os sorteios
+    - cron: "30 0 * * 0,3,5"
+    # 01/01 03:00 BRT (06:00 UTC) — resultado da Mega da Virada
+    - cron: "0 6 1 1 *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Instalar dependências
+        run: npm ci --legacy-peer-deps
+
+      - name: Testes (snapshot dos dados commitados)
+        run: npm test
+
+      - name: Atualizar dados (agendado/manual)
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: npm run update
+
+      - name: Commitar dados atualizados
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain data)" ]; then
+            git add data
+            git commit -m "chore: atualiza dados dos concursos [skip ci]"
+            git push
+          else
+            echo "Sem mudanças nos dados."
+          fi
+
+      - name: Build estático
+        env:
+          BASE_PATH: /mega-lab
+        run: npm run build
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
