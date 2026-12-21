@@ -114,6 +114,28 @@ async function main(): Promise<void> {
   const sorted = [...draws].sort((a, b) => a.contest - b.contest);
   const lastContest = sorted[sorted.length - 1].contest;
 
+  // Dados anteriores: se a API falhar (total ou parcialmente), preservamos o
+  // que já foi enriquecido em vez de sobrescrever com um resultado vazio.
+  let prevContests: Record<string, EnrichedContest> = {};
+  try {
+    const prev = JSON.parse(readFileSync(resolve(DATA_DIR, "enriched.json"), "utf8"));
+    prevContests = (prev.contests as Record<string, EnrichedContest>) ?? {};
+  } catch {
+    // sem enriched.json anterior: segue vazio
+  }
+  interface NextContestMeta {
+    number: number;
+    date: string;
+    estimatedValue: number | null;
+    specialEstimate: number | null;
+  }
+  let prevMeta: { lastContest?: number; nextContest?: NextContestMeta | null } = {};
+  try {
+    prevMeta = JSON.parse(readFileSync(resolve(DATA_DIR, "meta.json"), "utf8"));
+  } catch {
+    // sem meta.json anterior
+  }
+
   // Alvo: últimos 30 concursos + todas as Viradas (dedup).
   const targets = new Set<number>();
   for (let n = Math.max(1, lastContest - 29); n <= lastContest; n++) targets.add(n);
@@ -143,14 +165,25 @@ async function main(): Promise<void> {
     await sleep(THROTTLE_MS);
   }
 
+  const fetched = Object.keys(contests).length;
+  if (fetched === 0) {
+    console.error("✗ API da Caixa indisponível: nenhum concurso enriquecido. Dados existentes preservados.");
+    process.exit(1);
+  }
+
+  // Mantém o histórico enriquecido anterior e sobrescreve com o que veio fresco.
+  const merged: Record<string, EnrichedContest> = { ...prevContests, ...contests };
+
   const enriched = {
     generatedAt: new Date().toISOString(),
     source: API,
     lastContest,
-    contests,
+    contests: merged,
   };
   writeFileSync(resolve(DATA_DIR, "enriched.json"), JSON.stringify(enriched, null, 2) + "\n");
 
+  // Se não conseguimos a resposta do último concurso, preserva o nextContest
+  // anterior (quando o último concurso não mudou).
   const nextContest = lastResponse
     ? {
         number: lastResponse.numeroConcursoProximo ?? lastContest + 1,
@@ -158,7 +191,9 @@ async function main(): Promise<void> {
         estimatedValue: lastResponse.valorEstimadoProximoConcurso ?? null,
         specialEstimate: lastResponse.valorAcumuladoConcursoEspecial ?? null,
       }
-    : null;
+    : prevMeta.lastContest === lastContest
+      ? (prevMeta.nextContest ?? null)
+      : null;
 
   const meta = {
     updatedAt: new Date().toISOString(),
@@ -166,12 +201,14 @@ async function main(): Promise<void> {
     lastContest,
     lastDate: sorted[sorted.length - 1].date,
     viradaCount: viradas.length,
-    enrichedCount: Object.keys(contests).length,
+    enrichedCount: Object.keys(merged).length,
     nextContest,
   };
   writeFileSync(resolve(DATA_DIR, "meta.json"), JSON.stringify(meta, null, 2) + "\n");
 
-  console.log(`✓ enriched.json: ${Object.keys(contests).length} concursos | meta.json atualizado`);
+  console.log(
+    `✓ enriched.json: ${Object.keys(merged).length} concursos (${fetched} atualizados agora) | meta.json atualizado`
+  );
   if (mismatch > 0) console.error(`⚠ ${mismatch} divergência(s) API vs bulk (verifique manualmente)`);
   if (nextContest) console.log(`Próximo concurso: ${nextContest.number} em ${nextContest.date} (estimado R$ ${((nextContest.estimatedValue ?? 0) / 1e6).toFixed(0)} mi)`);
 }
