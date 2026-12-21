@@ -18,7 +18,8 @@ import {
   quantile,
 } from "../lib/stats";
 
-const data = JSON.parse(readFileSync(join(process.cwd(), "data", "draws.json"), "utf8"));
+// Snapshot congelado de 3.099 concursos (não muda quando data/ é atualizado).
+const data = JSON.parse(readFileSync(join(process.cwd(), "tests", "fixtures", "draws.json"), "utf8"));
 const draws: Draw[] = data.draws;
 
 describe("base de dados", () => {

@@ -1,6 +1,6 @@
 import { describe, it, expect } from "vitest";
 import { scoreGame, calibrate } from "../lib/patterns";
-import draws from "../data/draws.json";
+import draws from "./fixtures/draws.json";
 import type { Draw } from "../lib/stats";
 
 const allDraws = draws.draws as Draw[];

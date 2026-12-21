@@ -11,7 +11,7 @@ import {
   expectedHVL,
   theoreticalCheck,
 } from "../lib/probability";
-import draws from "../data/draws.json";
+import draws from "./fixtures/draws.json";
 import type { Draw } from "../lib/stats";
 
 const allDraws = draws.draws as Draw[];
