@@ -24,10 +24,10 @@ export function Volante({
         <div
           key={n}
           className={cn(
-            "flex aspect-square items-center justify-center rounded-md text-[11px] tabular-nums sm:text-xs",
+            "flex aspect-square items-center justify-center rounded-full text-[10px] tabular-nums sm:text-xs",
             drawn.has(n)
-              ? "bg-primary font-semibold text-primary-foreground"
-              : "text-muted-foreground/70"
+              ? "bg-primary font-bold text-primary-foreground shadow-sm"
+              : "text-muted-foreground/60"
           )}
         >
           {String(n).padStart(2, "0")}

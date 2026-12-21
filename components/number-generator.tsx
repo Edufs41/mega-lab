@@ -131,7 +131,7 @@ export function NumberGenerator({ previous }: { previous?: number[] }) {
                     {g.numbers.map((n) => (
                       <span
                         key={n}
-                        className="rounded-md bg-primary/10 px-2 py-1 text-base font-bold text-foreground"
+                        className="flex size-9 items-center justify-center rounded-full bg-primary text-sm font-bold text-primary-foreground shadow-sm sm:size-10 sm:text-base"
                       >
                         {String(n).padStart(2, "0")}
                       </span>

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
 import "./globals.css";
@@ -18,6 +18,10 @@ export const metadata: Metadata = {
     "Laboratório estatístico da Mega-Sena: histórico completo de concursos, frequências, padrões geométricos e Mega da Virada. Dados estáticos e análise honesta — sem promessas de previsão.",
 };
 
+export const viewport: Viewport = {
+  themeColor: "#209869",
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -25,20 +29,20 @@ export default function RootLayout({
 }>) {
   const meta = getMeta();
   return (
-    <html lang="pt-BR">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+    <html lang="pt-BR" className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className="antialiased">
         <div className="flex min-h-screen flex-col">
           <SiteNav />
           <main className="mx-auto w-full max-w-6xl flex-1 px-4 py-6 sm:px-6">
             {children}
           </main>
-          <footer className="border-t">
-            <div className="mx-auto max-w-6xl px-4 py-4 text-xs text-muted-foreground sm:px-6">
+          <footer className="bg-[#222] text-[#ccc]">
+            <div className="mx-auto max-w-6xl px-4 py-5 text-xs sm:px-6">
               <p>
                 Mega Lab usa dados públicos estáticos (lista de resultados e API da Caixa,
                 atualizada via GitHub Action). Nenhum jogo tem chance maior que outro:
                 {" "}
-                <Link href="/metodologia" className="underline">
+                <Link href="/metodologia" className="text-mega-light underline underline-offset-2">
                   metodologia e limitações
                 </Link>
                 .

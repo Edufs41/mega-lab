@@ -19,10 +19,13 @@ export default function SiteNav() {
     href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
 
   return (
-    <header className="sticky top-0 z-10 border-b bg-background/95 backdrop-blur">
+    <header className="sticky top-0 z-10 border-b border-white/10 bg-black text-white">
       <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3 sm:px-6">
-        <Link href="/" className="shrink-0 text-base font-semibold tracking-tight">
-          Mega&nbsp;Lab
+        <Link
+          href="/"
+          className="shrink-0 text-base font-bold tracking-tight text-white uppercase"
+        >
+          Mega&nbsp;<span className="text-mega-light">Lab</span>
         </Link>
         <nav className="flex flex-1 items-center gap-1 overflow-x-auto text-sm">
           {LINKS.map((l) => (
@@ -30,8 +33,8 @@ export default function SiteNav() {
               key={l.href}
               href={l.href}
               className={cn(
-                "rounded-md px-2 py-1 whitespace-nowrap text-muted-foreground transition-colors hover:text-foreground",
-                isActive(l.href) && "bg-muted font-medium text-foreground"
+                "rounded-md px-2 py-1 whitespace-nowrap text-white/65 transition-colors hover:text-white",
+                isActive(l.href) && "font-medium text-mega-light"
               )}
             >
               {l.label}
