@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2026-12-20T21:04:12.344Z",
+  "drawsCount": 3099,
+  "lastContest": 3099,
+  "lastDate": "2026-12-15",
+  "viradaCount": 17,
+  "enrichedCount": 47,
+  "nextContest": {
+    "number": 3100,
+    "date": "01/01/2027",
+    "estimatedValue": 1000000000,
+    "specialEstimate": 198928671.22
+  }
+}

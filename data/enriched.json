@@ -1,0 +1,2355 @@
+{
+  "generatedAt": "2026-12-20T21:04:12.339Z",
+  "source": "https://servicebus2.caixa.gov.br/portaldeloterias/api/megasena",
+  "lastContest": 3099,
+  "contests": {
+    "1140": {
+      "contest": 1140,
+      "apiDate": "2009-12-31",
+      "apiNumbers": [
+        10,
+        27,
+        40,
+        46,
+        49,
+        58
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 2,
+          "value": 72450747.46
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 734,
+          "value": 34724.23
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 55988,
+          "value": 650.33
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "BRASÍLIA",
+          "uf": "DF",
+          "position": 1
+        },
+        {
+          "city": "SANTA RITA DO PASSA QUATRO",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "1245": {
+      "contest": 1245,
+      "apiDate": "2010-12-31",
+      "apiNumbers": [
+        2,
+        10,
+        34,
+        37,
+        43,
+        50
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 4,
+          "value": 48598800.01
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 1561,
+          "value": 17722.09
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 94921,
+          "value": 416.34
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "CARIACICA",
+          "uf": "ES",
+          "position": 1
+        },
+        {
+          "city": "BELO HORIZONTE",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "FAZENDA RIO GRANDE",
+          "uf": "PR",
+          "position": 1
+        },
+        {
+          "city": "PINHAIS",
+          "uf": "PR",
+          "position": 1
+        }
+      ]
+    },
+    "1350": {
+      "contest": 1350,
+      "apiDate": "2011-12-31",
+      "apiNumbers": [
+        3,
+        4,
+        29,
+        36,
+        45,
+        55
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 5,
+          "value": 35523497.52
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 954,
+          "value": 33711.3
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 85582,
+          "value": 536.83
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "RUSSAS",
+          "uf": "CE",
+          "position": 1
+        },
+        {
+          "city": "BRASÍLIA",
+          "uf": "DF",
+          "position": 1
+        },
+        {
+          "city": "CARMO DO CAJURU",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "BELÉM",
+          "uf": "PA",
+          "position": 1
+        },
+        {
+          "city": "MAUÁ",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "1455": {
+      "contest": 1455,
+      "apiDate": "2012-12-31",
+      "apiNumbers": [
+        14,
+        32,
+        33,
+        36,
+        41,
+        52
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 3,
+          "value": 81594699.72
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 1368,
+          "value": 27413.18
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 113258,
+          "value": 473.01
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "APARECIDA DE GOIÂNIA",
+          "uf": "GO",
+          "position": 1
+        },
+        {
+          "city": "FRANCA",
+          "uf": "SP",
+          "position": 1
+        },
+        {
+          "city": "SÃO PAULO",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "1560": {
+      "contest": 1560,
+      "apiDate": "2013-12-31",
+      "apiNumbers": [
+        20,
+        30,
+        36,
+        38,
+        47,
+        53
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 4,
+          "value": 56169465.02
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 1147,
+          "value": 38701.2
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 90376,
+          "value": 701.67
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "MACEIÓ",
+          "uf": "AL",
+          "position": 1
+        },
+        {
+          "city": "TEOFILÂNDIA",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "CURITIBA",
+          "uf": "PR",
+          "position": 1
+        },
+        {
+          "city": "PALOTINA",
+          "uf": "PR",
+          "position": 1
+        }
+      ]
+    },
+    "1665": {
+      "contest": 1665,
+      "apiDate": "2014-12-31",
+      "apiNumbers": [
+        1,
+        5,
+        11,
+        16,
+        20,
+        56
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 4,
+          "value": 65823888.16
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 2581,
+          "value": 19764.32
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 168546,
+          "value": 432.36
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "BRASÍLIA",
+          "uf": "DF",
+          "position": 1
+        },
+        {
+          "city": "SANTA RITA DO TRIVELATO",
+          "uf": "MT",
+          "position": 1
+        },
+        {
+          "city": "SÃO PAULO",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "1775": {
+      "contest": 1775,
+      "apiDate": "2015-12-31",
+      "apiNumbers": [
+        2,
+        18,
+        31,
+        42,
+        51,
+        56
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 6,
+          "value": 41088919.05
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 827,
+          "value": 43913.49
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 62767,
+          "value": 826.55
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "Água Branca",
+          "uf": "AL",
+          "position": 1
+        },
+        {
+          "city": "Cerquilho",
+          "uf": "ES",
+          "position": 1
+        },
+        {
+          "city": "Guaçuí",
+          "uf": "ES",
+          "position": 1
+        },
+        {
+          "city": "Vila Velha",
+          "uf": "ES",
+          "position": 1
+        },
+        {
+          "city": "Vitória",
+          "uf": "ES",
+          "position": 1
+        }
+      ]
+    },
+    "1890": {
+      "contest": 1890,
+      "apiDate": "2016-12-31",
+      "apiNumbers": [
+        5,
+        11,
+        22,
+        24,
+        51,
+        53
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 6,
+          "value": 36824758.22
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 1665,
+          "value": 25481.21
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 124889,
+          "value": 485.3
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "SALVADOR",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "FORTALEZA",
+          "uf": "CE",
+          "position": 1
+        },
+        {
+          "city": "TRIZIDELA DO VALE",
+          "uf": "MA",
+          "position": 1
+        },
+        {
+          "city": "BELO HORIZONTE",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "CAMPO GRANDE",
+          "uf": "MS",
+          "position": 1
+        },
+        {
+          "city": "FAZENDA VILANOVA",
+          "uf": "RS",
+          "position": 1
+        }
+      ]
+    },
+    "2000": {
+      "contest": 2000,
+      "apiDate": "2017-12-31",
+      "apiNumbers": [
+        3,
+        6,
+        10,
+        17,
+        34,
+        37
+      ],
+      "special": true,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 17,
+          "value": 18042279.04
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 4862,
+          "value": 10565.03
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 173428,
+          "value": 423.12
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "Cruz das Almas",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "Prado",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "Uruçuca",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "Carmo do Cajuru",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "Contagem",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "Belém",
+          "uf": "PA",
+          "position": 1
+        },
+        {
+          "city": "Rio Azul",
+          "uf": "PR",
+          "position": 1
+        },
+        {
+          "city": "São João do Triunfo",
+          "uf": "PR",
+          "position": 1
+        },
+        {
+          "city": "Rio de Janeiro",
+          "uf": "RJ",
+          "position": 1
+        },
+        {
+          "city": "Seropédica",
+          "uf": "RJ",
+          "position": 1
+        },
+        {
+          "city": "Brusque",
+          "uf": "SC",
+          "position": 1
+        },
+        {
+          "city": "Guarulhos",
+          "uf": "SP",
+          "position": 1
+        },
+        {
+          "city": "São Paulo",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "2110": {
+      "contest": 2110,
+      "apiDate": "2018-12-31",
+      "apiNumbers": [
+        5,
+        10,
+        12,
+        18,
+        25,
+        33
+      ],
+      "special": true,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 52,
+          "value": 5818007.36
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 7688,
+          "value": 6644.73
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 303857,
+          "value": 240.17
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "Rio Branco",
+          "uf": "AC",
+          "position": 1
+        },
+        {
+          "city": "Manaus",
+          "uf": "AM",
+          "position": 1
+        },
+        {
+          "city": "Euclides da Cunha",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "Feira de Santana",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "Mata de São Joao",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "Salvador",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "Valença",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "Várzea Grande",
+          "uf": "CE",
+          "position": 1
+        },
+        {
+          "city": "Brasília",
+          "uf": "DF",
+          "position": 1
+        },
+        {
+          "city": "Bela Vista de Goiás",
+          "uf": "GO",
+          "position": 1
+        },
+        {
+          "city": "Jataí",
+          "uf": "GO",
+          "position": 1
+        },
+        {
+          "city": "Pedreiras",
+          "uf": "MA",
+          "position": 1
+        },
+        {
+          "city": "São Luis",
+          "uf": "MA",
+          "position": 1
+        },
+        {
+          "city": "Alfenas",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "Belo Horizonte",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "Divinópolis",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "Martinho Campos",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "São Sebastião do Paraíso",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "Corumbá",
+          "uf": "MS",
+          "position": 1
+        },
+        {
+          "city": "Costa Rica",
+          "uf": "MS",
+          "position": 1
+        },
+        {
+          "city": "Coxim",
+          "uf": "MS",
+          "position": 1
+        },
+        {
+          "city": "Almeirim",
+          "uf": "PA",
+          "position": 1
+        },
+        {
+          "city": "Itaituba",
+          "uf": "PA",
+          "position": 1
+        },
+        {
+          "city": "João Pessoa",
+          "uf": "PB",
+          "position": 1
+        },
+        {
+          "city": "Lagoa do Itaenga",
+          "uf": "PE",
+          "position": 1
+        },
+        {
+          "city": "Campo Mourão",
+          "uf": "PR",
+          "position": 1
+        },
+        {
+          "city": "Curitiba",
+          "uf": "PR",
+          "position": 1
+        },
+        {
+          "city": "Angra dos Reis",
+          "uf": "RJ",
+          "position": 1
+        },
+        {
+          "city": "Barra do Piraí",
+          "uf": "RJ",
+          "position": 1
+        },
+        {
+          "city": "Nova Iguaçu",
+          "uf": "RJ",
+          "position": 1
+        },
+        {
+          "city": "Rio de Janeiro",
+          "uf": "RJ",
+          "position": 1
+        }
+      ]
+    },
+    "2220": {
+      "contest": 2220,
+      "apiDate": "2019-12-31",
+      "apiNumbers": [
+        3,
+        35,
+        38,
+        40,
+        57,
+        58
+      ],
+      "special": true,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 4,
+          "value": 76053459.66
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 1031,
+          "value": 57537.06
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 77055,
+          "value": 1099.78
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "JUSCIMEIRA",
+          "uf": "MT",
+          "position": 1
+        },
+        {
+          "city": "CRICIUMA",
+          "uf": "SC",
+          "position": 1
+        },
+        {
+          "city": "SAO PAULO",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "2330": {
+      "contest": 2330,
+      "apiDate": "2020-12-31",
+      "apiNumbers": [
+        17,
+        20,
+        22,
+        35,
+        41,
+        42
+      ],
+      "special": true,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 2,
+          "value": 162625108.22
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 1384,
+          "value": 48978.81
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 105342,
+          "value": 919.27
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "CANAL ELETRONICO",
+          "uf": "--",
+          "position": 1
+        },
+        {
+          "city": "ARACAJU",
+          "uf": "SE",
+          "position": 1
+        }
+      ]
+    },
+    "2440": {
+      "contest": 2440,
+      "apiDate": "2021-12-31",
+      "apiNumbers": [
+        12,
+        15,
+        23,
+        32,
+        33,
+        46
+      ],
+      "special": true,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 2,
+          "value": 189062363.74
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 1712,
+          "value": 50861.33
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 143494,
+          "value": 866.88
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "CABO FRIO",
+          "uf": "RJ",
+          "position": 1
+        },
+        {
+          "city": "CAMPINAS",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "2550": {
+      "contest": 2550,
+      "apiDate": "2022-12-31",
+      "apiNumbers": [
+        4,
+        5,
+        10,
+        34,
+        58,
+        59
+      ],
+      "special": true,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 5,
+          "value": 108393993.26
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 2485,
+          "value": 45438.78
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 183921,
+          "value": 877.04
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "CANAL ELETRONICO",
+          "uf": "--",
+          "position": 1
+        },
+        {
+          "city": "FLORESTAL",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "ARROIO DO SAL",
+          "uf": "RS",
+          "position": 1
+        },
+        {
+          "city": "SANTOS",
+          "uf": "SP",
+          "position": 1
+        },
+        {
+          "city": "SAO JOSE DA BELA VISTA",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "2670": {
+      "contest": 2670,
+      "apiDate": "2023-12-31",
+      "apiNumbers": [
+        21,
+        24,
+        33,
+        41,
+        48,
+        56
+      ],
+      "special": true,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 5,
+          "value": 117778204.25
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 1996,
+          "value": 70083.58
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 164379,
+          "value": 1215.71
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "CANAL ELETRONICO",
+          "uf": "--",
+          "position": 1
+        },
+        {
+          "city": "SALVADOR",
+          "uf": "BA",
+          "position": 1
+        },
+        {
+          "city": "BOM DESPACHO",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "REDENCAO",
+          "uf": "PA",
+          "position": 1
+        },
+        {
+          "city": "IPIRA",
+          "uf": "SC",
+          "position": 1
+        }
+      ]
+    },
+    "2810": {
+      "contest": 2810,
+      "apiDate": "2024-12-31",
+      "apiNumbers": [
+        1,
+        17,
+        19,
+        29,
+        50,
+        57
+      ],
+      "special": true,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 8,
+          "value": 79435770.67
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 2201,
+          "value": 65895.79
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 190779,
+          "value": 1086.04
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "BRASILIA",
+          "uf": "DF",
+          "position": 1
+        },
+        {
+          "city": "NOVA LIMA",
+          "uf": "MG",
+          "position": 1
+        },
+        {
+          "city": "CURITIBA",
+          "uf": "PR",
+          "position": 1
+        },
+        {
+          "city": "PINHAIS",
+          "uf": "PR",
+          "position": 1
+        },
+        {
+          "city": "OSASCO",
+          "uf": "SP",
+          "position": 1
+        },
+        {
+          "city": "TUPA",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "2955": {
+      "contest": 2955,
+      "apiDate": "2026-01-01",
+      "apiNumbers": [
+        9,
+        13,
+        21,
+        32,
+        33,
+        59
+      ],
+      "special": true,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 6,
+          "value": 181892881.09
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 3921,
+          "value": 11931.42
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 308315,
+          "value": 216.76
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "CANAL ELETRONICO",
+          "uf": "--",
+          "position": 1
+        },
+        {
+          "city": "PONTA PORA",
+          "uf": "MS",
+          "position": 1
+        },
+        {
+          "city": "JOAO PESSOA",
+          "uf": "PB",
+          "position": 1
+        },
+        {
+          "city": "FRANCO DA ROCHA",
+          "uf": "SP",
+          "position": 1
+        }
+      ]
+    },
+    "3070": {
+      "contest": 3070,
+      "apiDate": "2026-10-14",
+      "apiNumbers": [
+        19,
+        27,
+        29,
+        43,
+        54,
+        60
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 91,
+          "value": 52767.96
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 7384,
+          "value": 1071.93
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3071": {
+      "contest": 3071,
+      "apiDate": "2026-10-18",
+      "apiNumbers": [
+        12,
+        22,
+        41,
+        45,
+        51,
+        52
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 102,
+          "value": 58806.72
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 7381,
+          "value": 1339.55
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3072": {
+      "contest": 3072,
+      "apiDate": "2026-10-20",
+      "apiNumbers": [
+        2,
+        6,
+        9,
+        16,
+        31,
+        40
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 140,
+          "value": 38295.72
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 9261,
+          "value": 954.26
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3073": {
+      "contest": 3073,
+      "apiDate": "2026-10-22",
+      "apiNumbers": [
+        4,
+        13,
+        23,
+        28,
+        41,
+        58
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 203,
+          "value": 23138.67
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 13143,
+          "value": 510.55
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3074": {
+      "contest": 3074,
+      "apiDate": "2026-10-24",
+      "apiNumbers": [
+        2,
+        3,
+        20,
+        25,
+        39,
+        57
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 175,
+          "value": 30318.56
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 11643,
+          "value": 651
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3075": {
+      "contest": 3075,
+      "apiDate": "2026-10-26",
+      "apiNumbers": [
+        7,
+        10,
+        14,
+        27,
+        36,
+        55
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 182,
+          "value": 19433.12
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 11018,
+          "value": 458.57
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3076": {
+      "contest": 3076,
+      "apiDate": "2026-10-27",
+      "apiNumbers": [
+        6,
+        30,
+        32,
+        38,
+        49,
+        57
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 68,
+          "value": 58086.17
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 6491,
+          "value": 869.3
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3077": {
+      "contest": 3077,
+      "apiDate": "2026-10-28",
+      "apiNumbers": [
+        2,
+        14,
+        18,
+        31,
+        35,
+        40
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 1,
+          "value": 324898791.61
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 116,
+          "value": 32185.33
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 7598,
+          "value": 701.97
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "CANAL ELETRONICO",
+          "uf": "--",
+          "position": 1
+        }
+      ]
+    },
+    "3078": {
+      "contest": 3078,
+      "apiDate": "2026-10-29",
+      "apiNumbers": [
+        5,
+        7,
+        12,
+        29,
+        34,
+        36
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 31,
+          "value": 20770.47
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 2333,
+          "value": 394.27
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3079": {
+      "contest": 3079,
+      "apiDate": "2026-10-30",
+      "apiNumbers": [
+        5,
+        9,
+        16,
+        40,
+        41,
+        59
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 12,
+          "value": 50706.28
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 1110,
+          "value": 783.1
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3080": {
+      "contest": 3080,
+      "apiDate": "2026-11-01",
+      "apiNumbers": [
+        13,
+        17,
+        28,
+        29,
+        39,
+        58
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 29,
+          "value": 38878.66
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 3133,
+          "value": 514.1
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3081": {
+      "contest": 3081,
+      "apiDate": "2026-11-04",
+      "apiNumbers": [
+        10,
+        17,
+        42,
+        43,
+        57,
+        59
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 63,
+          "value": 26360.17
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 3571,
+          "value": 664.35
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3082": {
+      "contest": 3082,
+      "apiDate": "2026-11-06",
+      "apiNumbers": [
+        4,
+        16,
+        23,
+        24,
+        38,
+        44
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 81,
+          "value": 20116.27
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 4527,
+          "value": 514.19
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3083": {
+      "contest": 3083,
+      "apiDate": "2026-11-08",
+      "apiNumbers": [
+        22,
+        25,
+        29,
+        37,
+        46,
+        54
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 1,
+          "value": 59526903.72
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 61,
+          "value": 23220.26
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 3117,
+          "value": 649.17
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "GOIANIA",
+          "uf": "GO",
+          "position": 1
+        }
+      ]
+    },
+    "3084": {
+      "contest": 3084,
+      "apiDate": "2026-11-10",
+      "apiNumbers": [
+        6,
+        14,
+        22,
+        30,
+        31,
+        37
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 1,
+          "value": 3287949.91
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 29,
+          "value": 28344.4
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 2264,
+          "value": 518.66
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "ITURAMA",
+          "uf": "MG",
+          "position": 1
+        }
+      ]
+    },
+    "3085": {
+      "contest": 3085,
+      "apiDate": "2026-11-12",
+      "apiNumbers": [
+        10,
+        27,
+        29,
+        37,
+        39,
+        59
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 30,
+          "value": 37046.54
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 2272,
+          "value": 698.81
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3086": {
+      "contest": 3086,
+      "apiDate": "2026-11-15",
+      "apiNumbers": [
+        3,
+        20,
+        35,
+        38,
+        43,
+        46
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 44,
+          "value": 32785.73
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 2538,
+          "value": 811.98
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3087": {
+      "contest": 3087,
+      "apiDate": "2026-11-17",
+      "apiNumbers": [
+        6,
+        10,
+        23,
+        25,
+        48,
+        50
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 53,
+          "value": 24857.75
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 3173,
+          "value": 593.15
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3088": {
+      "contest": 3088,
+      "apiDate": "2026-11-19",
+      "apiNumbers": [
+        10,
+        21,
+        24,
+        28,
+        34,
+        44
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 15,
+          "value": 93739.59
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 2750,
+          "value": 730.43
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3089": {
+      "contest": 3089,
+      "apiDate": "2026-11-22",
+      "apiNumbers": [
+        17,
+        18,
+        27,
+        36,
+        58,
+        59
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 26,
+          "value": 51466.57
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 2971,
+          "value": 643.42
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3090": {
+      "contest": 3090,
+      "apiDate": "2026-11-24",
+      "apiNumbers": [
+        10,
+        14,
+        27,
+        28,
+        47,
+        57
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 41,
+          "value": 38160.32
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 3800,
+          "value": 588.18
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3091": {
+      "contest": 3091,
+      "apiDate": "2026-11-26",
+      "apiNumbers": [
+        4,
+        19,
+        22,
+        23,
+        28,
+        37
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 64,
+          "value": 25521.49
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 5321,
+          "value": 438.52
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3092": {
+      "contest": 3092,
+      "apiDate": "2026-11-29",
+      "apiNumbers": [
+        3,
+        29,
+        30,
+        39,
+        44,
+        51
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 46,
+          "value": 40340.53
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 3240,
+          "value": 818.19
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3093": {
+      "contest": 3093,
+      "apiDate": "2026-12-01",
+      "apiNumbers": [
+        9,
+        11,
+        20,
+        32,
+        40,
+        49
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 68,
+          "value": 27752.46
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 3659,
+          "value": 736.8
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3094": {
+      "contest": 3094,
+      "apiDate": "2026-12-03",
+      "apiNumbers": [
+        1,
+        9,
+        17,
+        22,
+        28,
+        53
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 98,
+          "value": 20333.05
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 5748,
+          "value": 495.23
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3095": {
+      "contest": 3095,
+      "apiDate": "2026-12-06",
+      "apiNumbers": [
+        33,
+        36,
+        44,
+        46,
+        47,
+        60
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 1,
+          "value": 128180747.88
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 68,
+          "value": 38499.07
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 4579,
+          "value": 816.75
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "BREJO SANTO",
+          "uf": "CE",
+          "position": 1
+        }
+      ]
+    },
+    "3096": {
+      "contest": 3096,
+      "apiDate": "2026-12-08",
+      "apiNumbers": [
+        28,
+        30,
+        36,
+        44,
+        53,
+        59
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 15,
+          "value": 50698.15
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 1350,
+          "value": 804.73
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3097": {
+      "contest": 3097,
+      "apiDate": "2026-12-10",
+      "apiNumbers": [
+        8,
+        12,
+        33,
+        37,
+        39,
+        60
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 38,
+          "value": 23349.62
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 2382,
+          "value": 532.13
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3098": {
+      "contest": 3098,
+      "apiDate": "2026-12-13",
+      "apiNumbers": [
+        14,
+        16,
+        25,
+        33,
+        34,
+        35
+      ],
+      "special": false,
+      "accumulated": true,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 0,
+          "value": 0
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 42,
+          "value": 26984.27
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 2504,
+          "value": 646.58
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": []
+    },
+    "3099": {
+      "contest": 3099,
+      "apiDate": "2026-12-15",
+      "apiNumbers": [
+        28,
+        30,
+        33,
+        43,
+        51,
+        57
+      ],
+      "special": false,
+      "accumulated": false,
+      "prizes": [
+        {
+          "tier": 1,
+          "description": "6 acertos",
+          "winners": 1,
+          "value": 15317036.35
+        },
+        {
+          "tier": 2,
+          "description": "5 acertos",
+          "winners": 18,
+          "value": 58231.21
+        },
+        {
+          "tier": 3,
+          "description": "4 acertos",
+          "winners": 1883,
+          "value": 795.2
+        },
+        null,
+        null,
+        null
+      ],
+      "winners": [
+        {
+          "city": "CAMPO GRANDE",
+          "uf": "MS",
+          "position": 1
+        }
+      ]
+    }
+  }
+}
